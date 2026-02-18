@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\service\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:service\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\dtos\\pedidolistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:dtos\\pedidolistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\dtos\\pedidoinsumodetalledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:dtos\\pedidoinsumodetalledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\dtos\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:dtos\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\dtos\\pedidocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:dtos\\pedidocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\controllers\\catalogoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:controllers\\catalogoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\service\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:service\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\service\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:service\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|d:\\proyectos visual studio\\cnsc.impr\\cnsc.pedidos.api\\service\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA03AAA9-57DB-42BE-8402-C6A1245F0366}|cnsc.pedidos.api.csproj|solutionrelative:service\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-18T02:14:46.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PedidoListDto.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\PedidoListDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\PedidoListDto.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\PedidoListDto.cs",
+              "RelativeToolTip": "DTOs\\PedidoListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T17:19:21.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PedidoInsumoDetalleDto.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\PedidoInsumoDetalleDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\PedidoInsumoDetalleDto.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\PedidoInsumoDetalleDto.cs",
+              "RelativeToolTip": "DTOs\\PedidoInsumoDetalleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:32:00.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PedidoController.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Controllers\\PedidoController.cs",
+              "RelativeToolTip": "Controllers\\PedidoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:52:36.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PedidoCreateDto.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\PedidoCreateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\PedidoCreateDto.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\PedidoCreateDto.cs",
+              "RelativeToolTip": "DTOs\\PedidoCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:50:51.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PedidoDto.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\PedidoDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\PedidoDto.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\PedidoDto.cs",
+              "RelativeToolTip": "DTOs\\PedidoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:51:13.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "Models\\Pedido.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Models\\Pedido.cs",
+              "RelativeToolTip": "Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:50:18.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginRequest.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:03:49.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:40:36.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-13T14:09:03.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CatalogosController.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Controllers\\CatalogosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CatalogosController.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Controllers\\CatalogosController.cs",
+              "RelativeToolTip": "Controllers\\CatalogosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T17:52:13.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:08:51.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Service\\LoginService.cs",
+              "RelativeDocumentMoniker": "Service\\LoginService.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Service\\LoginService.cs",
+              "RelativeToolTip": "Service\\LoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:06:41.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IPedidoService.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Service\\IPedidoService.cs",
+              "RelativeDocumentMoniker": "Service\\IPedidoService.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Service\\IPedidoService.cs",
+              "RelativeToolTip": "Service\\IPedidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:51:31.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ILoginService.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Service\\ILoginService.cs",
+              "RelativeDocumentMoniker": "Service\\ILoginService.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Service\\ILoginService.cs",
+              "RelativeToolTip": "Service\\ILoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:06:25.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginResponse.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\DTOs\\LoginResponse.cs",
+              "RelativeToolTip": "DTOs\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:04:05.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PedidoService.cs",
+              "DocumentMoniker": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Service\\PedidoService.cs",
+              "RelativeDocumentMoniker": "Service\\PedidoService.cs",
+              "ToolTip": "D:\\Proyectos Visual Studio\\cnsc.impr\\cnsc.pedidos.api\\Service\\PedidoService.cs",
+              "RelativeToolTip": "Service\\PedidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:52:13.292Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

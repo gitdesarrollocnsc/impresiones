@@ -1,0 +1,9 @@
+export const COD_PAGINAS = {
+  FAMILIA: 1,
+  CAPITAN: 2,
+  COORDINADOR: 3,
+  ACTIVIDAD: 4,
+  PUNTAJE: 5,
+  ACTIVIDAD_C: 6,
+  REGPUNTAJE: 7,
+};

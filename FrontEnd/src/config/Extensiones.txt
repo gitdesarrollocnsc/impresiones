@@ -1,0 +1,8 @@
+Better Comments  ->  https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments
+Prettier -> https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+react  -> https://marketplace.visualstudio.com/items?itemName=burkeholland.simple-react-snippets
+       -> https://marketplace.visualstudio.com/items?itemName=xabikos.ReactSnippets
+       -> https://marketplace.visualstudio.com/items?itemName=msjsdiag.vscode-react-native
+Tailwind -> https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss
+Style components -> https://marketplace.visualstudio.com/items?itemName=styled-components.vscode-styled-components
+material icon -> https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme
